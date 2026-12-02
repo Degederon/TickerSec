@@ -1,0 +1,34 @@
+{
+  "name": "TickerSec",
+  "version": "2.8.7",
+  "comment": "Every published version with a permanent installer link (Settings → Updates → Previous versions).",
+  "versions": [
+    {
+      "version": "2.8.7",
+      "channel": "stable",
+      "date": "2026-11-25",
+      "notes": "Watchlist and industry tickers: name the companies you care about and any ticker flags them in a breach, hack or outage; eight tickers of cyber incidents by industry.",
+      "size": 81650637,
+      "sha256": "087f27f70e6bc48c75d62608a21a7eaf7d60469b811b7754f67124055e8b8941",
+      "installer": "https://github.com/Degederon/TickerSec/raw/4dd8d1fa763145b232341bf28b772dbc2bcec33f/TickerSec-Setup.exe"
+    },
+    {
+      "version": "2.8.6",
+      "channel": "stable",
+      "date": "2026-11-25",
+      "notes": "Local TV: about 400 local TV news stations across the U.S. — pick a whole state, a TV market or single stations, in one Local TV ticker or one per state. The station list refreshes itself between versions.",
+      "size": 81644685,
+      "sha256": "05c23ae27b8631b3668867ff549ea8318553e71485f1a8205d821f93f9045afa",
+      "installer": "https://github.com/Degederon/TickerSec/raw/d02ba4ea89e0cbaf9b75b7c486077f34237867f5/TickerSec-Setup.exe"
+    },
+    {
+      "version": "2.8.4",
+      "channel": "stable",
+      "date": "2026-11-23",
+      "notes": "Updates now come straight from the TickerSec GitHub repository. New Settings with a Status page, Headlines page and live preview; fixes headlines that stop opening.",
+      "size": 81624490,
+      "sha256": "03b6f299a1d8f428aadc0966cd280ad8732c9791ca67481cd668e6b19f3462b1",
+      "installer": "https://github.com/Degederon/TickerSec/raw/69470f894a5483401e3bf732921f6f756eb1d41e/TickerSec-Setup.exe"
+    }
+  ]
+}
