@@ -1,5 +1,15 @@
 # TickerSec release notes
 
+## 2.8.8
+- **New: International** (Settings → International) — 164 news sources from 15 world regions, every one tested before it was added: UK & Ireland, Canada, Australia & New Zealand, Western Europe, Nordics, Central & Eastern Europe, Middle East, Africa, South Asia, East Asia, Southeast Asia, Latin America & Caribbean, International Cyber Alerts, International Weather & Disasters and Google News for 49 countries. All off until you choose; tick a whole region or single sources.
+- **New: Own ticker for a Local TV station** — click 📌 next to a station in Settings → Local TV to give it a bar of its own; the rest keep scrolling together.
+- **New: World Breaking** — one ticker of breaking incidents anywhere in the world from 17 international outlets, newest first.
+- The international list (intl.json in this repository) refreshes itself between versions.
+- Settings pages now share the same controls: a count, search, **Clear all** (asks first, with Undo — now on News agencies too), **Select all / Clear** for each group (now on Industry tickers too), and **Test selected / Test all / Save results…** on every page.
+- **New: Beta channel** — Settings → Updates → Update channel: *Stable* (tested releases) or *Beta* (test versions first, plus every stable release). On a beta, switching back to Stable offers a one-click *Return to stable*.
+- **New: Previous versions** — Settings → Updates lists every published version; *Go back* installs an earlier one if an update causes a problem (settings kept, installer checked against its published checksum). TickerSec then won't offer the version you left again until something newer comes out (*Offer it again* undoes that).
+- Fixed: combined tickers (industries, Local TV and others) said "Couldn't reach…" when just one of their sources was down; they now show it only when every source fails, and otherwise say how many are unreachable. The "no new headlines" message no longer includes the ticker's description by mistake.
+
 ## 2.8.7
 - **New: Watchlist** — add the companies you care about (or one-click starter lists: banks, credit bureaus & payments, cloud & SaaS, carriers, airlines, retail, healthcare, crypto exchanges). Any ticker flags a headline that mentions one with a cyan highlight and a 👁 tag, plus an optional alert pop-up. *Only security news* keeps it to breaches, hacks, ransomware, leaks and outages.
 - **New: Industry tickers** — eight tickers of cyber incidents by industry (Finance & Crypto, Tech & SaaS, Healthcare & Pharma, Retail & Hospitality, Telecom & Media, Travel & Logistics, Industrial, Energy & Automotive, Education, Government & Nonprofit).

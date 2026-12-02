@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/Electron-33-47848F?logo=electron&logoColor=white" alt="Electron 33">
-  <img src="https://img.shields.io/badge/version-2.8.7-8A2BE2" alt="Version 2.8.7">
+  <img src="https://img.shields.io/badge/version-2.8.8-8A2BE2" alt="Version 2.8.8">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License MIT">
 </p>
 
@@ -18,6 +18,7 @@
 | Area | Items |
 |---|---|
 | 📰 **News agencies** | 186 built-in sources in 22 groups — world news by region (BBC, NPR, NYT, Fox, Al Jazeera, DW, Le Monde, NHK…), Cybersecurity, Government Cyber Alerts (CISA, FBI & IC3, UK NCSC, Canada, Australia), Threat Intelligence, Data Breaches, Vendor Security Advisories, Service Outages, Power and Internet & Telecom news, Technology, Science & Space, Health, Business & Markets, Sports, Weather & Disasters and Gaming — and any RSS or Atom feed you add |
+| 🗺️ **International** | 164 tested sources from 15 world regions — Europe, the Nordics, Africa, the Middle East, Asia, Latin America, Oceania — plus international cyber agencies, Google News for 49 countries and a 🌐 World Breaking ticker |
 | 👁 **Watchlist** | Name the companies you care about — your bank, employer, vendors — or add one-click starter lists, and any ticker flags them the moment they're in a breach, hack or outage |
 | 🏢 **Industry tickers** | Eight tickers of cyber incidents by industry: Finance & Crypto, Tech & SaaS, Healthcare & Pharma, Retail & Hospitality, Telecom & Media, Travel & Logistics, Industrial, Energy & Automotive, Education, Government & Nonprofit |
 | 📡 **Local TV** | About 400 local TV news stations in 190+ markets across the U.S. — pick a whole state, a TV market or single stations, in one ticker or one per state |
@@ -33,6 +34,7 @@
 - **Security operations** — Service Outages (one consolidated ticker from AWS, Azure, Microsoft 365, Google Cloud, Cloudflare, GitHub and more), Vendor Security Advisories, Threat Intelligence and Data Breaches
 - **Cyber Breaking News** — one ticker, consolidated feed, for zero-days, breaches, ransomware and CISA/FBI warnings from Google News, top security outlets and government feeds, newest first
 - **Breaking Across the U.S.** — one ticker, consolidated feed, watching Google News and 36 local TV stations nationwide for explosions, fires, evacuations, hazmat and disasters, newest first, each headline tagged with its station
+- **International** — 164 sources, every one tested before it was added, in 15 regions: UK & Ireland, Canada, Australia & New Zealand, Western Europe, Nordics, Central & Eastern Europe, Middle East, Africa, South Asia, East Asia, Southeast Asia, Latin America & Caribbean, International Cyber Alerts (CERT-EU, Germany's BSI, CERT-FR, NCSC-NL, JPCERT/CC, CERT Polska, CERT.at), International Weather & Disasters and Google News for 49 countries. Everything starts off — tick a whole region or single sources; each region scrolls as one combined bar (click its title strip to split it). Headlines in other languages can be translated. **World Breaking** adds one ticker of breaking incidents anywhere in the world from 17 international outlets. The list refreshes itself from this repository between versions
 - **Watchlist** — add companies and organizations (or one-click starter lists: big U.S. banks, credit bureaus & payments, cloud & SaaS, carriers, airlines, retail, healthcare, crypto exchanges). A headline that mentions one — in any ticker — gets a cyan highlight and a 👁 tag, with an optional alert pop-up. *Only security news* (on by default) keeps it to breaches, hacks, ransomware, leaks and outages
 - **Industry tickers** — eight tickers of cyber incidents (breaches, ransomware, hacks, leaks and outages) by industry, each built from a news search plus ten security news sites, newest first. Tick only the industries you follow; the industry list refreshes itself from this repository between versions:
   - 🏦 **Finance & Crypto** — Banks, credit unions, payments, credit bureaus, insurers, brokers and crypto exchanges
@@ -43,7 +45,7 @@
   - ✈️ **Travel & Logistics** — Airlines, airports, travel and booking, rail, shipping, freight and couriers
   - 🏭 **Industrial, Energy & Automotive** — Manufacturing, factories and OT/ICS, utilities, oil & gas, water, automakers and dealers
   - 🎓 **Education, Government & Nonprofit** — Schools and universities, cities, counties and agencies, charities and nonprofits
-- **Local TV** — about 400 local TV news stations across the U.S., grouped by state and TV market. Tick a whole state, a market (a city and the area it covers, even across state lines — New Jersey, for example, gets New York and Philadelphia) or single stations; the list opens on the states in your time zone. They scroll in one Local TV ticker, newest first — or one ticker per state — with an optional *Breaking only* filter. A whole state or market also picks up stations added later, and the station list refreshes itself from this repository between versions
+- **Local TV** — about 400 local TV news stations across the U.S., grouped by state and TV market. Tick a whole state, a market (a city and the area it covers, even across state lines — New Jersey, for example, gets New York and Philadelphia) or single stations; the list opens on the states in your time zone. They scroll in one Local TV ticker, newest first — or one ticker per state, and any station can be pinned (📌) to a ticker of its own — with an optional *Breaking only* filter. A whole state or market also picks up stations added later, and the station list refreshes itself from this repository between versions
 - **Window mode** — show the tickers in a normal window you can move, resize and minimize; docked tickers scroll when there are more than fit
 - **On/Off switch** — turn TickerSec off (no tickers, headlines or alerts) and back on from Settings, the tray, or Ctrl + Alt + T; remembered after a restart
 - **Status page** — Settings opens on a live overview: feeds working, headline count, last refresh and memory, every feed with a green / amber (backup) / red dot and the reason it failed, plus quick actions (refresh, hide, refresh the tickers, open the log, click report)
@@ -81,6 +83,15 @@
 
 > Windows SmartScreen may say "Windows protected your PC" because the installer isn't code-signed — click **More info → Run anyway**.
 
+### Updates, beta and going back
+
+TickerSec checks this repository for updates by itself (Settings → Updates).
+
+- **Update channel** — *Stable* gets tested releases only. *Beta* also gets test versions (numbered like `2.8.9-beta.1`) before everyone else; switching back to Stable while on a beta offers a one-click **Return to stable**.
+- **Previous versions** — every published version stays available. If an update causes a problem, **Go back** installs an earlier one; your settings, tickers and lists are kept, and the installer is checked against its published checksum before it runs. TickerSec then won't offer the version you left again until something newer comes out.
+
+The repository's update files: `latest.json` (stable), `beta.json` + `beta/TickerSec-Setup.exe` (beta, when there is one), `versions.json` (every version, each pinned to the commit that holds its installer), and the data lists `local-tv.json`, `industries.json` and `intl.json`, which refresh between versions.
+
 ### Uninstall
 
 Windows Settings → Apps → TickerSec → Uninstall. TickerSec asks once whether to keep your settings: **Yes** keeps your news services, alerts and other settings for a future reinstall; **No** removes everything — settings, saved sign-ins, caches and leftover update downloads — as if it was never installed; **Cancel** keeps it installed.
@@ -91,7 +102,7 @@ Right-click a ticker, click the tray icon, or start the app again.
 
 ## Privacy
 
-TickerSec talks only to the feed addresses you choose, to GitHub to check for updates (and for newer Local TV and industry lists) and, if translation is turned on, to the translation service you pick (headlines only). Settings stay on your PC in `%APPDATA%\TickerSec\settings.json`. No accounts, no tracking.
+TickerSec talks only to the feed addresses you choose, to GitHub to check for updates (and for newer Local TV, industry and international lists) and, if translation is turned on, to the translation service you pick (headlines only). Settings stay on your PC in `%APPDATA%\TickerSec\settings.json`. No accounts, no tracking.
 
 ## Formerly Breaking News
 
