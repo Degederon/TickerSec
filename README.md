@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/Electron-33-47848F?logo=electron&logoColor=white" alt="Electron 33">
-  <img src="https://img.shields.io/badge/version-2.8.8-8A2BE2" alt="Version 2.8.8">
+  <img src="https://img.shields.io/badge/version-2.8.9-8A2BE2" alt="Version 2.8.9">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License MIT">
 </p>
 
@@ -17,7 +17,8 @@
 
 | Area | Items |
 |---|---|
-| 📰 **News agencies** | 186 built-in sources in 22 groups — world news by region (BBC, NPR, NYT, Fox, Al Jazeera, DW, Le Monde, NHK…), Cybersecurity, Government Cyber Alerts (CISA, FBI & IC3, UK NCSC, Canada, Australia), Threat Intelligence, Data Breaches, Vendor Security Advisories, Service Outages, Power and Internet & Telecom news, Technology, Science & Space, Health, Business & Markets, Sports, Weather & Disasters and Gaming — and any RSS or Atom feed you add |
+| 📰 **News agencies** | 248 built-in sources in 24 groups — world news by region (BBC, NPR, NYT, Fox, Al Jazeera, DW, Le Monde, NHK…), Cybersecurity, Government Cyber Alerts (CISA, FBI & IC3, UK NCSC, Canada, Australia), Threat Intelligence, Data Breaches, Vendor Security Advisories, Service Outages, Recalls & Safety, Power and Internet & Telecom news, Technology, Science & Space, Health, Business & Markets, Sports, Weather & Disasters and Gaming — and any RSS or Atom feed you add |
+| ⚠️ **Weather alerts** | Official National Weather Service warnings for the states you pick — all 50 states, DC, Puerto Rico and the territories — in one ticker |
 | 🗺️ **International** | 164 tested sources from 15 world regions — Europe, the Nordics, Africa, the Middle East, Asia, Latin America, Oceania — plus international cyber agencies, Google News for 49 countries and a 🌐 World Breaking ticker |
 | 👁 **Watchlist** | Name the companies you care about — your bank, employer, vendors — or add one-click starter lists, and any ticker flags them the moment they're in a breach, hack or outage |
 | 🏢 **Industry tickers** | Eight tickers of cyber incidents by industry: Finance & Crypto, Tech & SaaS, Healthcare & Pharma, Retail & Hospitality, Telecom & Media, Travel & Logistics, Industrial, Energy & Automotive, Education, Government & Nonprofit |
@@ -34,6 +35,8 @@
 - **Security operations** — Service Outages (one consolidated ticker from AWS, Azure, Microsoft 365, Google Cloud, Cloudflare, GitHub and more), Vendor Security Advisories, Threat Intelligence and Data Breaches
 - **Cyber Breaking News** — one ticker, consolidated feed, for zero-days, breaches, ransomware and CISA/FBI warnings from Google News, top security outlets and government feeds, newest first
 - **Breaking Across the U.S.** — one ticker, consolidated feed, watching Google News and 36 local TV stations nationwide for explosions, fires, evacuations, hazmat and disasters, newest first, each headline tagged with its station
+- **Weather alerts** — official National Weather Service alerts (tornado, severe thunderstorm, flood, winter storm, heat…) for the states you pick, in one ⚠️ Weather Alerts ticker; *Warnings only* (on by default) leaves out watches and advisories
+- **Recalls & Safety** — one ticker of official recalls: CPSC products, FDA recalls and MedWatch safety alerts, USDA meat & poultry, NHTSA vehicles
 - **International** — 164 sources, every one tested before it was added, in 15 regions: UK & Ireland, Canada, Australia & New Zealand, Western Europe, Nordics, Central & Eastern Europe, Middle East, Africa, South Asia, East Asia, Southeast Asia, Latin America & Caribbean, International Cyber Alerts (CERT-EU, Germany's BSI, CERT-FR, NCSC-NL, JPCERT/CC, CERT Polska, CERT.at), International Weather & Disasters and Google News for 49 countries. Everything starts off — tick a whole region or single sources; each region scrolls as one combined bar (click its title strip to split it). Headlines in other languages can be translated. **World Breaking** adds one ticker of breaking incidents anywhere in the world from 17 international outlets. The list refreshes itself from this repository between versions
 - **Watchlist** — add companies and organizations (or one-click starter lists: big U.S. banks, credit bureaus & payments, cloud & SaaS, carriers, airlines, retail, healthcare, crypto exchanges). A headline that mentions one — in any ticker — gets a cyan highlight and a 👁 tag, with an optional alert pop-up. *Only security news* (on by default) keeps it to breaches, hacks, ransomware, leaks and outages
 - **Industry tickers** — eight tickers of cyber incidents (breaches, ransomware, hacks, leaks and outages) by industry, each built from a news search plus ten security news sites, newest first. Tick only the industries you follow; the industry list refreshes itself from this repository between versions:

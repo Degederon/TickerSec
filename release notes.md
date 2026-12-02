@@ -1,5 +1,11 @@
 # TickerSec release notes
 
+## 2.8.9
+- **New: Weather alerts** (Settings → Weather alerts) — official National Weather Service alerts for the states you pick (all 50 states, DC, Puerto Rico and the territories), in one ⚠️ Weather Alerts ticker. *Warnings only* (on by default) leaves out watches and advisories.
+- **New: Recalls & Safety** — one ticker of official recalls: CPSC products, FDA recalls, FDA MedWatch safety alerts, USDA meat & poultry and NHTSA vehicles.
+- **62 more sources, every one tested before it was added:** 14 service status pages (Dropbox, Box, Datadog, Twilio, Stripe, PayPal, Epic Games, Reddit, Notion, DigitalOcean, Vercel, Twitch, Akamai/Linode, Jira & Confluence); 8 vendors in Vendor Security Advisories (Ivanti, SonicWall, Citrix, VMware, Juniper, Atlassian, SAP, Adobe); Microsoft Threat Intelligence, ESET, Rapid7, Proofpoint, Exploit-DB and Google Project Zero in Threat Intelligence; AP, Reuters, USA Today, NBC News, Axios, Politico and The Hill in U.S. News; CDC, FDA, STAT and Medical Xpress in Health; NOAA, Phys.org, New Scientist and Nature in Science & Space; Eurogamer, Kotaku, GamesRadar+ and Steam in Gaming; NFL, NBA, MLB, NHL, college football, college basketball and soccer in Sports; scam warnings in Cybersecurity; and *New from EPOMD Training Labs*.
+- Everything new starts off — your tickers don't change until you pick something.
+
 ## 2.8.8
 - **New: International** (Settings → International) — 164 news sources from 15 world regions, every one tested before it was added: UK & Ireland, Canada, Australia & New Zealand, Western Europe, Nordics, Central & Eastern Europe, Middle East, Africa, South Asia, East Asia, Southeast Asia, Latin America & Caribbean, International Cyber Alerts, International Weather & Disasters and Google News for 49 countries. All off until you choose; tick a whole region or single sources.
 - **New: Own ticker for a Local TV station** — click 📌 next to a station in Settings → Local TV to give it a bar of its own; the rest keep scrolling together.
