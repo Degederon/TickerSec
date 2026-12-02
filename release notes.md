@@ -1,5 +1,11 @@
 # TickerSec release notes
 
+## 2.8.10
+- **Previous versions always offers up to 3 versions back** (Settings → Updates), plus any newer or beta version. The list now loads as soon as Settings opens.
+- Versions older than 2.8.8 don't have this list, so they're marked: going back to one of those means reinstalling from GitHub to come forward again.
+- A "skipping version X" note left from going back clears itself once a newer version is installed.
+- **Release notes in the app:** Settings → Updates shows what's new in the installed version, and each version in Previous versions has a *What's new* button — both from that version's GitHub Release.
+
 ## 2.8.9
 - **New: Weather alerts** (Settings → Weather alerts) — official National Weather Service alerts for the states you pick (all 50 states, DC, Puerto Rico and the territories), in one ⚠️ Weather Alerts ticker. *Warnings only* (on by default) leaves out watches and advisories.
 - **New: Recalls & Safety** — one ticker of official recalls: CPSC products, FDA recalls, FDA MedWatch safety alerts, USDA meat & poultry and NHTSA vehicles.
